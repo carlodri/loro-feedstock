@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: loro
-  version: "1.21.3"
+  version: "1.21.5"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/loro-${{ version }}.tar.gz
-  sha256: 07a6196e038a1dbb7c9d72a42a9fa683076de3f60a2d1c9b12d0672492a3302c
+  sha256: cf23c23a91826f7a13770feac43aa92519e190b8fce70c896808716e794d78bc
 
 build:
   number: 0
